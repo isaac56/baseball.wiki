@@ -3,6 +3,8 @@
 2. Web socket 연결 추가 (refresh 타이밍 알려 줄 수 있도록)
 3. Authorization으로 인증 및 로그인
 
+## Database 스키마 설계
+![](https://github.com/isaac56/baseball/blob/dev/BE/docs/database/Schema.png)
 
 ## API 설계
 
