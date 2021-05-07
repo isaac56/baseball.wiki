@@ -6,9 +6,6 @@
 ## Database 스키마 설계
 ![](https://github.com/isaac56/baseball/blob/dev/BE/docs/database/Schema.png)
 
-## OAuth Flow Chart
-![OAuth_flow](https://user-images.githubusercontent.com/56751259/117400886-7b83cb00-af3e-11eb-8ac0-6656c87c72b4.png)
-
 ## API 설계
 
 1. 게임방 목록
@@ -170,3 +167,6 @@ GET /room/history
 
 }
 ```
+
+## OAuth Flow Chart
+![OAuth_flow](https://user-images.githubusercontent.com/56751259/117400886-7b83cb00-af3e-11eb-8ac0-6656c87c72b4.png)
